@@ -1,0 +1,29 @@
+# Documentation: https://www.rubydoc.info/github/Homebrew/brew/master/Formula
+
+class GitlabCiVerify < Formula
+    desc "Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks."
+    version "$version"
+
+    on_macos do
+      on_intel do
+        url "https://github.com/timo-reymann/gitlab-ci-verify/releases/download/$tag/gitlab-ci-verify_darwin-amd64"
+        sha256 "$sha256_mac_amd64"
+      end
+      on_arm do
+        url "https://github.com/timo-reymann/gitlab-ci-verify/releases/download/$tag/gitlab-ci-verify_darwin-arm64"
+        sha256 "$sha256_mac_arm64"
+      end
+    end
+
+    def install
+        if Hardware::CPU.arm?
+            bin.install "gitlab-ci-verify_darwin-arm64" => "gitlab-ci-verify"
+        else
+            bin.install "gitlab-ci-verify_darwin-amd64" => "gitlab-ci-verify"
+        end
+    end
+
+    test do
+      system "false"
+    end
+  end

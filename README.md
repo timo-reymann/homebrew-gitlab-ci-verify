@@ -1,15 +1,14 @@
 homebrew-gitlab-ci-verify
 ===
-[![LICENSE](https://img.shields.io/github/license/timo-reymann/homebrew-gitlab-ci-verify)](https://github.com/timo-reymann/homebrew-gitlab-ci-verify/blob/main/LICENSE)
-
 
 <p align="center">
   <img width="300" src="https://brew.sh/assets/img/homebrew-256x256.png">
 </p>
 
-<p align="center">
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+[![LICENSE](https://img.shields.io/github/license/timo-reymann/homebrew-gitlab-ci-verify)](https://github.com/timo-reymann/homebrew-gitlab-ci-verify/blob/main/LICENSE)
+
 HomeBrew formula for <a href="https://github.com/timo-reymann/gitlab-ci-verify">gitlab-ci-verify</a>.
-  </p>
 
 ## Install
 
@@ -39,3 +38,6 @@ Trigger a regeneration manually with:
 ```bash
 gh api repos/timo-reymann/homebrew-gitlab-ci-verify/dispatches -f event_type=upstream-release
 ```
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.

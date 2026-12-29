@@ -1,5 +1,6 @@
 homebrew-gitlab-ci-verify
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/homebrew-gitlab-ci-verify)](https://github.com/timo-reymann/homebrew-gitlab-ci-verify/blob/main/LICENSE)
 
 
@@ -39,3 +40,6 @@ Trigger a regeneration manually with:
 ```bash
 gh api repos/timo-reymann/homebrew-gitlab-ci-verify/dispatches -f event_type=upstream-release
 ```
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.

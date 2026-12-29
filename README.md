@@ -1,12 +1,12 @@
 homebrew-gitlab-ci-verify
 ===
-[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
-[![LICENSE](https://img.shields.io/github/license/timo-reymann/homebrew-gitlab-ci-verify)](https://github.com/timo-reymann/homebrew-gitlab-ci-verify/blob/main/LICENSE)
-
 
 <p align="center">
   <img width="300" src="https://brew.sh/assets/img/homebrew-256x256.png">
 </p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+[![LICENSE](https://img.shields.io/github/license/timo-reymann/homebrew-gitlab-ci-verify)](https://github.com/timo-reymann/homebrew-gitlab-ci-verify/blob/main/LICENSE)
 
 <p align="center">
 HomeBrew formula for <a href="https://github.com/timo-reymann/gitlab-ci-verify">gitlab-ci-verify</a>.
